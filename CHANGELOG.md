@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the daemontools cookbook.
 
+## [2.0.2](https://github.com/sous-chefs/daemontools/compare/v2.0.1...v2.0.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([4d07316](https://github.com/sous-chefs/daemontools/commit/4d073169ac2f1d88309df6665a13bec1da7d1c1d))
+
 ## [2.0.1](https://github.com/sous-chefs/daemontools/compare/v2.0.0...v2.0.1) (2026-07-09)
 
 
